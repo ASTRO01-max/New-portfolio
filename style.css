@@ -1,5 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 
+:root {
+    --font-mono: "Space Mono", monospace;
+    --font-nanum: "Nanum Pen Script", cursive;
+    --fg: #fff;
+    --dark-pink: #b58afc;
+}
+
 * {
     padding: 0;
     margin: 0;
@@ -7,7 +14,8 @@
 }
 
 body {
-    background-color: #000;
+    /* background-color: #000; */
+    background-color: purple;
 }
 
 .about {
@@ -45,7 +53,117 @@ body {
     -webkit-text-fill-color: transparent;
 }
 
-
 .skills {
+    background-image: url("./src/makaron.png");
+    background-repeat: no-repeat;
+    background-position: bottom;
+    padding: 160px 0 500px;
+}
+
+.skills__title {
+    font-family: var(--font-mono);
+    font-size: 48px;
+    color: var(--fg);
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.skills__list {
+    display: flex;
+  
+    /* x oqida center qilish */
+    justify-content: center;
+  
+    gap: 40px;
+  
+    /* ortiqchasi pastdan chiqadi */
+    flex-wrap: wrap;
+    list-style: none;
+  }
+  
+  .skills__item {
+    padding: 15px 30px;
+    border-radius: 30px;
+    border: 2px solid transparent;
+    border-image: linear-gradient(270deg, #dba6f4 11.87%, #a981fe 100%) 1;
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: bold;
+    font-family: var(--font-mono);
+  
+    background: -webkit-linear-gradient(#ffe597, #aaff82);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  
+}
+
+.skills__item-text {
+    background-color: transparent;
+    font-size: 24px;
+    line-height: 32px;
+    background: -webkit-linear-gradient(#FFE597, #AAFF82);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+.journey {
+    padding: 87px 0;
+    background-image: url("/src/Group\ 2836.png");
+    background-repeat: no-repeat;
+    /* background-position: calc(50% - 140px) calc(50% + 160px), calc(50% + 2px); */
     
 }
+
+.journey__title{
+    font-size: 48px;
+    font-family: var(--font-mono);
+    line-height: 64px;
+    color: var(--fg);
+    text-align: center;
+    margin-bottom: 240px;
+}
+
+.journey__wrapper {
+    display: flex;
+    gap: 480px;
+
+}
+
+.journey__text{
+    font-family: var(--font-mono);
+    font-size: 40px;
+    line-height: 40px;
+    
+    font-family: Nanum Pen;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 40px;
+    leading-trim: NONE;
+    line-height: 40px;
+    letter-spacing: 0px;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+    
+    background: -webkit-linear-gradient(#BFF0FF, #82B4FF);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.journey__text-left {
+    font-family: var(--font-mono);
+    font-size: 40px;
+    line-height: 40px;
+    font-family: DM Sans;
+    font-weight: 400;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 32px;
+    letter-spacing: 0%;
+
+    background: -webkit-linear-gradient(#BFF0FF, #82B4FF);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
